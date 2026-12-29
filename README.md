@@ -51,6 +51,16 @@ python run_all.py
 
 ---
 
+## 复用到你的城市（AI-Ready 模板工作流）
+
+本仓库已抽象为一套**可跨城市复用的标准 AI 协同工作流**。只需点击 GitHub 页面右上角 **`Use this template`**（或 `git clone`），配合以下 3 份标准化文档即可让你的 AI 编程助手（Antigravity / Cursor / Claude Code 等）带你从零复刻到任意城市：
+
+- **[`AGENTS.md`](AGENTS.md)**：给 AI 看的工程宪章（固化 `-1000` 辐射定标检查、ROI 级 SCL 云量校验、≥120 m 空间分层盲标、零泄漏 5 折 CV、Web 墨卡托重投影等 6 条红线）。
+- **[`docs/AI_PLAYBOOK.md`](docs/AI_PLAYBOOK.md)**：人机协同 4 阶段标准 SOP、通关验收 Gate 与国内网络/断点下载急救包。
+- **[`docs/PROMPTS.md`](docs/PROMPTS.md)**：开箱即用的 4 阶段结构化 Prompt 模板（填入 `[ROI_KEY]`、`[BBOX]`、`[T1/T2 日期]` 即可逐步执行）。
+
+---
+
 ## 交付物导航
 
 | 交付物 | 路径 | 说明 |
