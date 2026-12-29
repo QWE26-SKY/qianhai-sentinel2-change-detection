@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8" />
+<title>深圳前海 Sentinel-2 地表变化自动检测 — 1页技术报告 (v1.0)</title>
+<style>
+  @page { size: A4; margin: 12mm 14mm; }
+  * { box-sizing: border-box; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Microsoft YaHei", "PingFang SC", sans-serif;
+    color: #1e293b; background: #f8fafc; margin: 0; padding: 18px; line-height: 1.5; font-size: 12px;
+  }
+  .page {
+    max-width: 920px; margin: 0 auto; background: #ffffff;
+    padding: 24px 28px; border-radius: 10px; box-shadow: 0 6px 24px rgba(15,23,42,0.08);
+  }
+  @media print {
+    body { background: #fff; padding: 0; font-size: 10.5px; line-height: 1.42; }
+    .page { box-shadow: none; padding: 0; max-width: 100%; border-radius: 0; }
+    .no-print { display: none; }
+  }
+  .header { border-bottom: 2.5px solid #0f172a; padding-bottom: 10px; margin-bottom: 12px; display: flex; justify-content: space-between; align-items: flex-end; gap: 12px; }
+  .header h1 { margin: 0; font-size: 19px; color: #0f172a; }
+  .header .meta { font-size: 11px; color: #475569; text-align: right; }
+  .callout { background: #eff6ff; border-left: 4px solid #2563eb; padding: 8px 12px; border-radius: 4px; margin-bottom: 12px; font-size: 11.5px; color: #1e3a8a; }
+  .kpi-strip { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; margin-bottom: 12px; }
+  .kpi { background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 7px; padding: 7px 10px; text-align: center; }
+  .kpi .v { font-size: 16px; font-weight: 800; color: #0f766e; }
+  .kpi .k { font-size: 10.5px; color: #475569; }
+  h2 { font-size: 13.5px; color: #0f172a; border-left: 3.5px solid #0f766e; padding-left: 8px; margin: 12px 0 6px 0; }
+  .two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+  table { width: 100%; border-collapse: collapse; margin: 6px 0 8px 0; font-size: 11px; }
+  th, td { border: 1px solid #cbd5e1; padding: 4px 7px; text-align: center; }
+  th { background: #f1f5f9; color: #0f172a; font-weight: 700; }
+  tr.best { background: #ecfdf5; font-weight: 700; }
+  td.left { text-align: left; }
+  ul { margin: 4px 0 6px 0; padding-left: 18px; }
+  li { margin-bottom: 3px; }
+  .fig-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin: 8px 0; }
+  .fig-box { border: 1px solid #e2e8f0; border-radius: 6px; padding: 6px; text-align: center; background: #fff; }
+  .fig-box img { width: 100%; height: auto; border-radius: 4px; display: block; }
+  .fig-cap { font-size: 10px; color: #64748b; margin-top: 4px; }
+  .print-btn { float: right; background: #0f172a; color: #fff; border: none; border-radius: 6px; padding: 6px 12px; cursor: pointer; font-size: 12px; }
+</style>
+</head>
+<body>
+<div class="page">
+  <button class="print-btn no-print" onclick="window.print()">🖨️ 打印 / 导出 PDF</button>
+  <div class="header">
+    <div>
+      <h1>基于 Sentinel-2 双时相影像的深圳前海地表变化自动检测</h1>
+      <div style="font-size:11.5px; color:#475569; margin-top:3px;">面向「低空巡检 + 卫星协同感知」的可复现轻量化遥感分析流水线（v1.0）</div>
+    </div>
+    <div class="meta">
+      研究区：深圳前海 &amp; 大铲湾（106.75 km²）<br/>
+      期次：2023-11-20 → 2026-01-08（10 m）
+    </div>
+  </div>
+
+  <div class="callout">
+    <b>核心故事：</b>在大湾区高强度城市更新场景下，无人机全域高频巡检成本高、覆盖窄。本系统利用免费开源 Sentinel-2 L2A 影像自动筛查广域变化热点并量化置信度，过滤 93% 的海面/阴影假变化，为低空无人机精准派单复核提供「广域预警—定点详查」前端感知底座。
+  </div>
+
+  <div class="kpi-strip">
+    <div class="kpi"><div class="v">0.667</div><div class="k">5-Fold CV F1（基线 0.433）</div></div>
+    <div class="kpi"><div class="v">0.943</div><div class="k">ROC-AUC（PR-AUC 0.681）</div></div>
+    <div class="kpi"><div class="v">-93.0%</div><div class="k">水体假变化面积降幅</div></div>
+    <div class="kpi"><div class="v">4.67 km²</div><div class="k">检出变化（无偏估计 6.28±2.82）</div></div>
+  </div>
+
+  <div class="two-col">
+    <div>
+      <h2>1. 数据与辐射定标验证</h2>
+      <ul>
+        <li><b>同季低云景：</b>同属 <code>49QGE</code>（<code>EPSG:32649</code>），T1/T2 的 ROI 内云/云影率仅 <b>0.10% / 0.07%</b>，实现 10 m 像素级精确配准。</li>
+        <li><b>PB ≥ 04.00 偏移实证：</b>Collection 1 COG 含 <code>scale=0.0001, offset=-0.1</code>（先减 1000）。定标后 T1 植被/水体 NDVI 中位数为 <b>0.751 / -0.395</b>；未减 1000 则严重失真为 0.439 / -0.079。</li>
+      </ul>
+    </div>
+    <div>
+      <h2>2. 方法演进与盲标验证设计</h2>
+      <ul>
+        <li><b>特征栈（22 维）：</b>两期 <code>NDVI / NDBI / NDWI / Brightness</code>、差值与绝对差值、6 波段光谱变化模长 <code>CVA</code>，叠加 5 项 <code>3×3</code> 邻域均值捕捉空间连片性。</li>
+        <li><b>分层盲标 200 点：</b>4 层分层随机抽样（最小间距 ≥ 120 m 防自相关、盲序打乱），明确将港口过路货轮/堆场挪箱标为未变化 <code>0</code>，获 <code>199</code> 个有效样本（<code>19</code> 变化 / <code>180</code> 未变化）。</li>
+      </ul>
+    </div>
+  </div>
+
+  <h2>3. 定量评估（5 折分层交叉验证，默认均衡阈值 p = 0.50，零数据泄漏）</h2>
+  <table>
+    <thead>
+      <tr><th>模型 / 方法</th><th>Precision</th><th>Recall</th><th>F1-Score</th><th>PR-AUC</th><th>ROC-AUC</th><th>TP / FP / FN / TN</th></tr>
+    </thead>
+    <tbody>
+      <tr><td class="left">Week 2 朴素基线 |ΔNDVI| ≥ 0.20</td><td>0.317</td><td>0.684</td><td>0.433</td><td>0.513</td><td>0.848</td><td>13 / 28 / 6 / 152</td></tr>
+      <tr><td class="left">Week 2 去水体基线 |ΔNDVI| ≥ 0.20</td><td>0.480</td><td>0.632</td><td>0.545</td><td>0.631</td><td>0.850</td><td>12 / 13 / 7 / 167</td></tr>
+      <tr><td class="left">Week 3 逻辑回归（17 维单像元）</td><td>0.405</td><td><b>0.789</b></td><td>0.536</td><td>0.566</td><td>0.910</td><td>15 / 22 / 4 / 158</td></tr>
+      <tr><td class="left">Week 3 随机森林（17 维单像元）</td><td>0.636</td><td>0.368</td><td>0.467</td><td>0.611</td><td>0.909</td><td>7 / 4 / 12 / 176</td></tr>
+      <tr class="best"><td class="left">Week 3 随机森林（22 维：光谱 + 3×3 空间邻域）</td><td>0.706</td><td>0.632</td><td>0.667</td><td>0.681</td><td>0.943</td><td>12 / 5 / 7 / 175</td></tr>
+    </tbody>
+  </table>
+
+  <div class="fig-grid">
+    <div class="fig-box">
+      <img src="../outputs/figures/04_model_comparison_metrics.png" alt="Model comparison and feature importance" />
+      <div class="fig-cap">图 1：混淆矩阵、模型消融对比与 Top-12 特征重要性（3×3 CVA 与亮度变化贡献最大）</div>
+    </div>
+    <div class="fig-box">
+      <img src="../outputs/figures/04_ml_wins_and_errors_zoom.png" alt="Zoomed visual verification" />
+      <div class="fig-cap">图 2：四大关键地标对比（企鹅岛裸土建楼检出 + 前海湾水体假变化清零）</div>
+    </div>
+  </div>
+
+  <div class="two-col">
+    <div>
+      <h2>4. 面积分解与核心误差来源</h2>
+      <ul>
+        <li><b>面积构成（4.67 km²，≥ 0.25 ha）：</b>毁绿施工 <b>1.73 km²</b>、竣工绿化 <b>1.72 km²</b>、裸土→建筑/硬化 <b>1.22 km²</b>（弥补单指标 ΔNDVI 盲区），与 Olofsson (2014) 无偏估计 <code>6.28 ± 2.82 km²</code> 一致。</li>
+        <li><b>误差根因：</b>单指标 <code>ΔNDVI</code> 49.7% 误检源于海面悬浮泥沙与货轮，另受冬至低太阳高度角阴影影响；22 维 RF 残余 <code>5 FP / 7 FN</code> 主要位于拆建混合边界与集装箱高频装卸区。</li>
+      </ul>
+    </div>
+    <div>
+      <h2>5. 下一步演进（第 5–6 周）</h2>
+      <ul>
+        <li><b>多期时间窗定位：</b>引入 2024–2025 年中间季度影像，识别具体施工起止时间窗；</li>
+        <li><b>跨区泛化检验：</b>零微调迁移至 <code>configs/roi.json</code> 已预置的<b>深圳光明科学城</b>，验证城郊农林→园区场景泛化能力；</li>
+        <li><b>低空巡检联动：</b>将交互地图中的 Top-15 变化热点导出为无人机巡检围栏（GeoJSON），打通空天地协同闭环。</li>
+      </ul>
+    </div>
+  </div>
+</div>
+</body>
+</html>

@@ -1,0 +1,494 @@
+{
+  "ingested_at": "2026-12-29T16:37:03",
+  "source_mode": "local_manual_download",
+  "backend": "geotiff_lite",
+  "roi": "qianhai",
+  "roi_config": {
+    "name": "深圳前海与大铲湾片区",
+    "name_en": "Shenzhen Qianhai & Dachan Bay",
+    "bbox": [
+      113.84,
+      22.48,
+      113.94,
+      22.57
+    ],
+    "approx_size_km": [
+      10.3,
+      10.0
+    ],
+    "notes": "覆盖大铲湾腾讯企鹅岛、前海桂湾/前湾/妈湾、前海湾岸线与宝安中心，包含填海、大型基建施工与海岸水体变化。"
+  },
+  "grid": {
+    "crs": "EPSG:32649",
+    "epsg": 32649,
+    "bounds": [
+      792040,
+      2488720,
+      802540,
+      2498900
+    ],
+    "width_m": 10500,
+    "height_m": 10180
+  },
+  "scenes": {
+    "t1": {
+      "dir": "data/processed/qianhai/t1",
+      "item_id": "local_t1_2023-11-20",
+      "date": "2023-11-20",
+      "metadata": {
+        "date": "2023-11-20",
+        "source_dir": "data/raw/t1",
+        "safe_xml": {},
+        "grid": {
+          "crs": "EPSG:32649",
+          "epsg": 32649,
+          "bounds": [
+            792040,
+            2488720,
+            802540,
+            2498900
+          ],
+          "width_m": 10500,
+          "height_m": 10180
+        },
+        "bands": {
+          "B02": {
+            "file": "B02.tif",
+            "source_file": "data/raw/t1/B02.tif",
+            "resolution_m": 10,
+            "shape": [
+              1018,
+              1050
+            ],
+            "dtype": "uint16",
+            "nodata": 0,
+            "calibration": {
+              "scale": 0.0001,
+              "offset": -0.1,
+              "source": "geotiff_gdal_metadata",
+              "gdal_scale": 0.0001,
+              "gdal_offset": -0.1
+            },
+            "raw_min": 1,
+            "raw_max": 20368,
+            "raw_p01": 1117.0,
+            "raw_p50": 1592.0,
+            "raw_p95": 2616.0
+          },
+          "B03": {
+            "file": "B03.tif",
+            "source_file": "data/raw/t1/B03.tif",
+            "resolution_m": 10,
+            "shape": [
+              1018,
+              1050
+            ],
+            "dtype": "uint16",
+            "nodata": 0,
+            "calibration": {
+              "scale": 0.0001,
+              "offset": -0.1,
+              "source": "geotiff_gdal_metadata",
+              "gdal_scale": 0.0001,
+              "gdal_offset": -0.1
+            },
+            "raw_min": 579,
+            "raw_max": 19072,
+            "raw_p01": 1169.0,
+            "raw_p50": 1776.0,
+            "raw_p95": 2918.0
+          },
+          "B04": {
+            "file": "B04.tif",
+            "source_file": "data/raw/t1/B04.tif",
+            "resolution_m": 10,
+            "shape": [
+              1018,
+              1050
+            ],
+            "dtype": "uint16",
+            "nodata": 0,
+            "calibration": {
+              "scale": 0.0001,
+              "offset": -0.1,
+              "source": "geotiff_gdal_metadata",
+              "gdal_scale": 0.0001,
+              "gdal_offset": -0.1
+            },
+            "raw_min": 747,
+            "raw_max": 18160,
+            "raw_p01": 1148.0,
+            "raw_p50": 1608.0,
+            "raw_p95": 3204.0
+          },
+          "B08": {
+            "file": "B08.tif",
+            "source_file": "data/raw/t1/B08.tif",
+            "resolution_m": 10,
+            "shape": [
+              1018,
+              1050
+            ],
+            "dtype": "uint16",
+            "nodata": 0,
+            "calibration": {
+              "scale": 0.0001,
+              "offset": -0.1,
+              "source": "geotiff_gdal_metadata",
+              "gdal_scale": 0.0001,
+              "gdal_offset": -0.1
+            },
+            "raw_min": 924,
+            "raw_max": 17312,
+            "raw_p01": 1097.0,
+            "raw_p50": 2578.0,
+            "raw_p95": 4372.0
+          },
+          "B11": {
+            "file": "B11.tif",
+            "source_file": "data/raw/t1/B11.tif",
+            "resolution_m": 20,
+            "shape": [
+              509,
+              525
+            ],
+            "dtype": "uint16",
+            "nodata": 0,
+            "calibration": {
+              "scale": 0.0001,
+              "offset": -0.1,
+              "source": "geotiff_gdal_metadata",
+              "gdal_scale": 0.0001,
+              "gdal_offset": -0.1
+            },
+            "raw_min": 1055,
+            "raw_max": 16333,
+            "raw_p01": 1071.0,
+            "raw_p50": 2315.0,
+            "raw_p95": 3662.0
+          },
+          "B12": {
+            "file": "B12.tif",
+            "source_file": "data/raw/t1/B12.tif",
+            "resolution_m": 20,
+            "shape": [
+              509,
+              525
+            ],
+            "dtype": "uint16",
+            "nodata": 0,
+            "calibration": {
+              "scale": 0.0001,
+              "offset": -0.1,
+              "source": "geotiff_gdal_metadata",
+              "gdal_scale": 0.0001,
+              "gdal_offset": -0.1
+            },
+            "raw_min": 998,
+            "raw_max": 16192,
+            "raw_p01": 1059.0,
+            "raw_p50": 1880.0,
+            "raw_p95": 3254.0
+          },
+          "SCL": {
+            "file": "SCL.tif",
+            "source_file": "data/raw/t1/SCL.tif",
+            "resolution_m": 20,
+            "shape": [
+              509,
+              525
+            ],
+            "dtype": "uint8",
+            "nodata": 0,
+            "calibration": {
+              "scale": 1.0,
+              "offset": 0.0,
+              "source": "categorical_mask"
+            },
+            "raw_min": 2,
+            "raw_max": 9,
+            "raw_p01": 4.0,
+            "raw_p50": 5.0,
+            "raw_p95": 6.0
+          }
+        },
+        "radiometric_sanity_check": {
+          "roi_coverage_pct": 100.0,
+          "roi_cloud_shadow_pct": 0.1,
+          "roi_clear_pct": 99.57,
+          "scl_histogram": {
+            "2": 876,
+            "4": 55315,
+            "5": 141408,
+            "6": 67284,
+            "7": 2075,
+            "8": 243,
+            "9": 24
+          },
+          "calibrated_red_p50_water": 0.0388,
+          "calibrated_nir_p50_water": 0.0155,
+          "calibrated_ndvi_veg": {
+            "count": 221260,
+            "p10": 0.508,
+            "p50": 0.7512,
+            "p90": 0.8681
+          },
+          "calibrated_ndvi_urban_bare": {
+            "count": 565632,
+            "p10": 0.0252,
+            "p50": 0.1679,
+            "p90": 0.4745
+          },
+          "calibrated_ndvi_water": {
+            "count": 269136,
+            "p10": -0.5099,
+            "p50": -0.3953,
+            "p90": 0.0047
+          },
+          "uncalibrated_raw_ndvi_veg": {
+            "count": 221260,
+            "p10": 0.2804,
+            "p50": 0.4389,
+            "p90": 0.5656
+          },
+          "uncalibrated_raw_ndvi_water": {
+            "count": 269136,
+            "p10": -0.1255,
+            "p50": -0.0791,
+            "p90": 0.0025
+          }
+        }
+      }
+    },
+    "t2": {
+      "dir": "data/processed/qianhai/t2",
+      "item_id": "local_t2_2026-01-08",
+      "date": "2026-01-08",
+      "metadata": {
+        "date": "2026-01-08",
+        "source_dir": "data/raw/t2",
+        "safe_xml": {},
+        "grid": {
+          "crs": "EPSG:32649",
+          "epsg": 32649,
+          "bounds": [
+            792040,
+            2488720,
+            802540,
+            2498900
+          ],
+          "width_m": 10500,
+          "height_m": 10180
+        },
+        "bands": {
+          "B02": {
+            "file": "B02.tif",
+            "source_file": "data/raw/t2/B02 (1).tif",
+            "resolution_m": 10,
+            "shape": [
+              1018,
+              1050
+            ],
+            "dtype": "uint16",
+            "nodata": 0,
+            "calibration": {
+              "scale": 0.0001,
+              "offset": -0.1,
+              "source": "geotiff_gdal_metadata",
+              "gdal_scale": 0.0001,
+              "gdal_offset": -0.1
+            },
+            "raw_min": 0,
+            "raw_max": 17616,
+            "raw_p01": 1034.0,
+            "raw_p50": 1538.0,
+            "raw_p95": 2614.0
+          },
+          "B03": {
+            "file": "B03.tif",
+            "source_file": "data/raw/t2/B03 (1).tif",
+            "resolution_m": 10,
+            "shape": [
+              1018,
+              1050
+            ],
+            "dtype": "uint16",
+            "nodata": 0,
+            "calibration": {
+              "scale": 0.0001,
+              "offset": -0.1,
+              "source": "geotiff_gdal_metadata",
+              "gdal_scale": 0.0001,
+              "gdal_offset": -0.1
+            },
+            "raw_min": 0,
+            "raw_max": 18832,
+            "raw_p01": 1082.0,
+            "raw_p50": 1724.0,
+            "raw_p95": 2910.0
+          },
+          "B04": {
+            "file": "B04.tif",
+            "source_file": "data/raw/t2/B04 (1).tif",
+            "resolution_m": 10,
+            "shape": [
+              1018,
+              1050
+            ],
+            "dtype": "uint16",
+            "nodata": 0,
+            "calibration": {
+              "scale": 0.0001,
+              "offset": -0.1,
+              "source": "geotiff_gdal_metadata",
+              "gdal_scale": 0.0001,
+              "gdal_offset": -0.1
+            },
+            "raw_min": 528,
+            "raw_max": 17888,
+            "raw_p01": 1071.0,
+            "raw_p50": 1525.0,
+            "raw_p95": 3168.0
+          },
+          "B08": {
+            "file": "B08.tif",
+            "source_file": "data/raw/t2/B08.tif",
+            "resolution_m": 10,
+            "shape": [
+              1018,
+              1050
+            ],
+            "dtype": "uint16",
+            "nodata": 0,
+            "calibration": {
+              "scale": 0.0001,
+              "offset": -0.1,
+              "source": "geotiff_gdal_metadata",
+              "gdal_scale": 0.0001,
+              "gdal_offset": -0.1
+            },
+            "raw_min": 984,
+            "raw_max": 17168,
+            "raw_p01": 1038.0,
+            "raw_p50": 2470.0,
+            "raw_p95": 4344.0
+          },
+          "B11": {
+            "file": "B11.tif",
+            "source_file": "data/raw/t2/B11 (1).tif",
+            "resolution_m": 20,
+            "shape": [
+              509,
+              525
+            ],
+            "dtype": "uint16",
+            "nodata": 0,
+            "calibration": {
+              "scale": 0.0001,
+              "offset": -0.1,
+              "source": "geotiff_gdal_metadata",
+              "gdal_scale": 0.0001,
+              "gdal_offset": -0.1
+            },
+            "raw_min": 954,
+            "raw_max": 13998,
+            "raw_p01": 1052.0,
+            "raw_p50": 2189.0,
+            "raw_p95": 3685.0
+          },
+          "B12": {
+            "file": "B12.tif",
+            "source_file": "data/raw/t2/B12 (1).tif",
+            "resolution_m": 20,
+            "shape": [
+              509,
+              525
+            ],
+            "dtype": "uint16",
+            "nodata": 0,
+            "calibration": {
+              "scale": 0.0001,
+              "offset": -0.1,
+              "source": "geotiff_gdal_metadata",
+              "gdal_scale": 0.0001,
+              "gdal_offset": -0.1
+            },
+            "raw_min": 982,
+            "raw_max": 16109,
+            "raw_p01": 1044.0,
+            "raw_p50": 1778.0,
+            "raw_p95": 3213.0
+          },
+          "SCL": {
+            "file": "SCL.tif",
+            "source_file": "data/raw/t2/SCL (1).tif",
+            "resolution_m": 20,
+            "shape": [
+              509,
+              525
+            ],
+            "dtype": "uint8",
+            "nodata": 0,
+            "calibration": {
+              "scale": 1.0,
+              "offset": 0.0,
+              "source": "categorical_mask"
+            },
+            "raw_min": 2,
+            "raw_max": 10,
+            "raw_p01": 4.0,
+            "raw_p50": 5.0,
+            "raw_p95": 6.0
+          }
+        },
+        "radiometric_sanity_check": {
+          "roi_coverage_pct": 100.0,
+          "roi_cloud_shadow_pct": 0.07,
+          "roi_clear_pct": 99.78,
+          "scl_histogram": {
+            "2": 401,
+            "4": 48939,
+            "5": 147968,
+            "6": 69694,
+            "7": 42,
+            "8": 146,
+            "9": 19,
+            "10": 16
+          },
+          "calibrated_red_p50_water": 0.0338,
+          "calibrated_nir_p50_water": 0.0118,
+          "calibrated_ndvi_veg": {
+            "count": 195756,
+            "p10": 0.5417,
+            "p50": 0.7655,
+            "p90": 0.8693
+          },
+          "calibrated_ndvi_urban_bare": {
+            "count": 591872,
+            "p10": 0.0468,
+            "p50": 0.1973,
+            "p90": 0.5291
+          },
+          "calibrated_ndvi_water": {
+            "count": 278776,
+            "p10": -0.6152,
+            "p50": -0.4847,
+            "p90": 0.0634
+          },
+          "uncalibrated_raw_ndvi_veg": {
+            "count": 195756,
+            "p10": 0.292,
+            "p50": 0.4385,
+            "p90": 0.5571
+          },
+          "uncalibrated_raw_ndvi_water": {
+            "count": 278776,
+            "p10": -0.1265,
+            "p50": -0.0867,
+            "p90": 0.0228
+          }
+        }
+      }
+    }
+  }
+}

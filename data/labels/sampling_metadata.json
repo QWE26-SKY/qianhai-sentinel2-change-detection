@@ -1,0 +1,47 @@
+{
+  "roi": "qianhai",
+  "t1_date": "2023-11-20",
+  "t2_date": "2026-01-08",
+  "seed": 42,
+  "min_spacing_px": 12,
+  "min_spacing_m": 120,
+  "total_valid_pixels": 1067474,
+  "total_samples": 200,
+  "feature_names": [
+    "ndvi_t1",
+    "ndvi_t2",
+    "dndvi",
+    "abs_dndvi",
+    "ndbi_t1",
+    "ndbi_t2",
+    "dndbi",
+    "abs_dndbi",
+    "ndwi_t1",
+    "ndwi_t2",
+    "dndwi",
+    "abs_dndwi",
+    "bright_t1",
+    "bright_t2",
+    "dbright",
+    "abs_dbright",
+    "cva_mag"
+  ],
+  "strata_populations_px": {
+    "S1_high_land_change": 184819,
+    "S2_moderate_land_change": 221295,
+    "S3_water_hard_fp": 263892,
+    "S4_stable_land": 397468
+  },
+  "strata_weights": {
+    "S1_high_land_change": 0.173137,
+    "S2_moderate_land_change": 0.207307,
+    "S3_water_hard_fp": 0.247212,
+    "S4_stable_land": 0.372344
+  },
+  "strata_sample_counts": {
+    "S1_high_land_change": 65,
+    "S2_moderate_land_change": 45,
+    "S3_water_hard_fp": 30,
+    "S4_stable_land": 60
+  }
+}

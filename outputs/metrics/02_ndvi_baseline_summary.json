@@ -1,0 +1,681 @@
+{
+  "roi": "qianhai",
+  "t1_date": "2023-11-20",
+  "t2_date": "2026-01-08",
+  "threshold": 0.2,
+  "min_pixels": 25,
+  "min_area_ha": 0.25,
+  "roi_valid_area_km2": 106.749,
+  "raw_unfiltered_km2": 11.866,
+  "raw_total_km2": 7.933,
+  "raw_total_pct": 7.43,
+  "water_fp_km2": 3.939,
+  "water_fp_share_pct": 49.7,
+  "land_only_km2": 3.941,
+  "land_loss_km2": 2.147,
+  "land_gain_km2": 1.847,
+  "veg_to_veg_seasonal_km2": 0.19,
+  "dark_shadow_involved_km2": 0.017,
+  "num_patches_raw": 572,
+  "num_patches_land_only": 448,
+  "scl_transition_area_ha": {
+    "Water -> Water": 393.89,
+    "Urban/Bare -> Urban/Bare": 185.28,
+    "Vegetation -> Urban/Bare": 118.58,
+    "Urban/Bare -> Vegetation": 31.43,
+    "Vegetation -> Vegetation": 18.98,
+    "Unclassified -> Urban/Bare": 12.68,
+    "Urban/Bare -> Water": 10.51,
+    "Water -> Vegetation": 7.22,
+    "Water -> Urban/Bare": 6.99,
+    "Vegetation -> Water": 3.7,
+    "Unclassified -> Water": 1.68,
+    "Vegetation -> Dark/Shadow": 1.08
+  },
+  "threshold_sensitivity": [
+    {
+      "threshold": 0.15,
+      "unfiltered_km2": 20.087,
+      "filtered_total_km2": 14.348,
+      "filtered_pct_roi": 13.44,
+      "water_fp_km2": 7.434,
+      "water_fp_share_pct": 51.8,
+      "land_only_km2": 6.914,
+      "num_patches": 835
+    },
+    {
+      "threshold": 0.2,
+      "unfiltered_km2": 11.866,
+      "filtered_total_km2": 7.933,
+      "filtered_pct_roi": 7.43,
+      "water_fp_km2": 3.939,
+      "water_fp_share_pct": 49.7,
+      "land_only_km2": 3.994,
+      "num_patches": 572
+    },
+    {
+      "threshold": 0.25,
+      "unfiltered_km2": 7.261,
+      "filtered_total_km2": 4.719,
+      "filtered_pct_roi": 4.42,
+      "water_fp_km2": 2.156,
+      "water_fp_share_pct": 45.7,
+      "land_only_km2": 2.564,
+      "num_patches": 398
+    },
+    {
+      "threshold": 0.3,
+      "unfiltered_km2": 4.626,
+      "filtered_total_km2": 2.922,
+      "filtered_pct_roi": 2.74,
+      "water_fp_km2": 1.125,
+      "water_fp_share_pct": 38.5,
+      "land_only_km2": 1.797,
+      "num_patches": 291
+    }
+  ],
+  "top_15_patches": [
+    {
+      "patch_id": 148,
+      "pixel_count": 17275,
+      "area_m2": 1727500,
+      "area_ha": 172.75,
+      "bbox_rc": [
+        225,
+        241,
+        588,
+        392
+      ],
+      "centroid_rc": [
+        432.7,
+        306.3
+      ],
+      "lon": 113.86897,
+      "lat": 22.53219,
+      "mean_delta_ndvi": -0.2889,
+      "mean_ndvi_t1": -0.3012,
+      "mean_ndvi_t2": -0.5901,
+      "direction": "decrease",
+      "dominant_scl_t1": "Water",
+      "dominant_scl_t2": "Water",
+      "water_both_frac": 0.992,
+      "veg_both_frac": 0.001,
+      "dark_any_frac": 0.0,
+      "auto_category": "false_water_fluctuation"
+    },
+    {
+      "patch_id": 395,
+      "pixel_count": 3202,
+      "area_m2": 320200,
+      "area_ha": 32.02,
+      "bbox_rc": [
+        634,
+        0,
+        753,
+        78
+      ],
+      "centroid_rc": [
+        702.6,
+        31.9
+      ],
+      "lon": 113.84182,
+      "lat": 22.50831,
+      "mean_delta_ndvi": -0.2156,
+      "mean_ndvi_t1": -0.2298,
+      "mean_ndvi_t2": -0.4454,
+      "direction": "decrease",
+      "dominant_scl_t1": "Water",
+      "dominant_scl_t2": "Water",
+      "water_both_frac": 0.953,
+      "veg_both_frac": 0.008,
+      "dark_any_frac": 0.0,
+      "auto_category": "false_water_fluctuation"
+    },
+    {
+      "patch_id": 246,
+      "pixel_count": 2407,
+      "area_m2": 240700,
+      "area_ha": 24.07,
+      "bbox_rc": [
+        357,
+        421,
+        486,
+        489
+      ],
+      "centroid_rc": [
+        423.9,
+        452.7
+      ],
+      "lon": 113.88321,
+      "lat": 22.53273,
+      "mean_delta_ndvi": 0.2993,
+      "mean_ndvi_t1": -0.3679,
+      "mean_ndvi_t2": -0.0686,
+      "direction": "increase",
+      "dominant_scl_t1": "Water",
+      "dominant_scl_t2": "Water",
+      "water_both_frac": 0.997,
+      "veg_both_frac": 0.0,
+      "dark_any_frac": 0.0,
+      "auto_category": "false_water_fluctuation"
+    },
+    {
+      "patch_id": 167,
+      "pixel_count": 2077,
+      "area_m2": 207700,
+      "area_ha": 20.77,
+      "bbox_rc": [
+        250,
+        0,
+        315,
+        41
+      ],
+      "centroid_rc": [
+        282.3,
+        18.8
+      ],
+      "lon": 113.84133,
+      "lat": 22.54626,
+      "mean_delta_ndvi": -0.5196,
+      "mean_ndvi_t1": -0.0193,
+      "mean_ndvi_t2": -0.5388,
+      "direction": "decrease",
+      "dominant_scl_t1": "Water",
+      "dominant_scl_t2": "Water",
+      "water_both_frac": 1.0,
+      "veg_both_frac": 0.0,
+      "dark_any_frac": 0.0,
+      "auto_category": "false_water_fluctuation"
+    },
+    {
+      "patch_id": 275,
+      "pixel_count": 1484,
+      "area_m2": 148400,
+      "area_ha": 14.84,
+      "bbox_rc": [
+        430,
+        380,
+        522,
+        435
+      ],
+      "centroid_rc": [
+        478.6,
+        409.7
+      ],
+      "lon": 113.87893,
+      "lat": 22.52787,
+      "mean_delta_ndvi": 0.3745,
+      "mean_ndvi_t1": -0.2796,
+      "mean_ndvi_t2": 0.0949,
+      "direction": "increase",
+      "dominant_scl_t1": "Water",
+      "dominant_scl_t2": "Water",
+      "water_both_frac": 0.797,
+      "veg_both_frac": 0.0,
+      "dark_any_frac": 0.0,
+      "auto_category": "false_water_fluctuation"
+    },
+    {
+      "patch_id": 161,
+      "pixel_count": 1202,
+      "area_m2": 120200,
+      "area_ha": 12.02,
+      "bbox_rc": [
+        238,
+        315,
+        287,
+        380
+      ],
+      "centroid_rc": [
+        258.9,
+        345.9
+      ],
+      "lon": 113.87315,
+      "lat": 22.5478,
+      "mean_delta_ndvi": -0.579,
+      "mean_ndvi_t1": 0.7296,
+      "mean_ndvi_t2": 0.1506,
+      "direction": "decrease",
+      "dominant_scl_t1": "Vegetation",
+      "dominant_scl_t2": "Urban/Bare",
+      "water_both_frac": 0.0,
+      "veg_both_frac": 0.024,
+      "dark_any_frac": 0.0,
+      "auto_category": "candidate_veg_loss_or_construction"
+    },
+    {
+      "patch_id": 249,
+      "pixel_count": 1158,
+      "area_m2": 115800,
+      "area_ha": 11.58,
+      "bbox_rc": [
+        360,
+        482,
+        431,
+        546
+      ],
+      "centroid_rc": [
+        396.8,
+        507.9
+      ],
+      "lon": 113.88862,
+      "lat": 22.53508,
+      "mean_delta_ndvi": 0.3768,
+      "mean_ndvi_t1": 0.17,
+      "mean_ndvi_t2": 0.5468,
+      "direction": "increase",
+      "dominant_scl_t1": "Urban/Bare",
+      "dominant_scl_t2": "Vegetation",
+      "water_both_frac": 0.067,
+      "veg_both_frac": 0.045,
+      "dark_any_frac": 0.0,
+      "auto_category": "candidate_greening_or_reclamation"
+    },
+    {
+      "patch_id": 1,
+      "pixel_count": 953,
+      "area_m2": 95300,
+      "area_ha": 9.53,
+      "bbox_rc": [
+        0,
+        0,
+        41,
+        30
+      ],
+      "centroid_rc": [
+        19.5,
+        12.7
+      ],
+      "lon": 113.84122,
+      "lat": 22.56998,
+      "mean_delta_ndvi": -0.3058,
+      "mean_ndvi_t1": -0.333,
+      "mean_ndvi_t2": -0.6387,
+      "direction": "decrease",
+      "dominant_scl_t1": "Water",
+      "dominant_scl_t2": "Water",
+      "water_both_frac": 0.992,
+      "veg_both_frac": 0.0,
+      "dark_any_frac": 0.0,
+      "auto_category": "false_water_fluctuation"
+    },
+    {
+      "patch_id": 256,
+      "pixel_count": 941,
+      "area_m2": 94100,
+      "area_ha": 9.41,
+      "bbox_rc": [
+        385,
+        134,
+        452,
+        166
+      ],
+      "centroid_rc": [
+        419.0,
+        148.8
+      ],
+      "lon": 113.8537,
+      "lat": 22.5337,
+      "mean_delta_ndvi": -0.2428,
+      "mean_ndvi_t1": -0.2924,
+      "mean_ndvi_t2": -0.5351,
+      "direction": "decrease",
+      "dominant_scl_t1": "Water",
+      "dominant_scl_t2": "Water",
+      "water_both_frac": 1.0,
+      "veg_both_frac": 0.0,
+      "dark_any_frac": 0.0,
+      "auto_category": "false_water_fluctuation"
+    },
+    {
+      "patch_id": 348,
+      "pixel_count": 784,
+      "area_m2": 78400,
+      "area_ha": 7.84,
+      "bbox_rc": [
+        564,
+        168,
+        612,
+        215
+      ],
+      "centroid_rc": [
+        586.8,
+        192.6
+      ],
+      "lon": 113.85765,
+      "lat": 22.51848,
+      "mean_delta_ndvi": -0.2334,
+      "mean_ndvi_t1": -0.3939,
+      "mean_ndvi_t2": -0.6273,
+      "direction": "decrease",
+      "dominant_scl_t1": "Water",
+      "dominant_scl_t2": "Water",
+      "water_both_frac": 1.0,
+      "veg_both_frac": 0.0,
+      "dark_any_frac": 0.0,
+      "auto_category": "false_water_fluctuation"
+    },
+    {
+      "patch_id": 254,
+      "pixel_count": 692,
+      "area_m2": 69200,
+      "area_ha": 6.92,
+      "bbox_rc": [
+        374,
+        229,
+        418,
+        265
+      ],
+      "centroid_rc": [
+        391.3,
+        244.7
+      ],
+      "lon": 113.86307,
+      "lat": 22.53603,
+      "mean_delta_ndvi": 0.3341,
+      "mean_ndvi_t1": 0.0726,
+      "mean_ndvi_t2": 0.4068,
+      "direction": "increase",
+      "dominant_scl_t1": "Urban/Bare",
+      "dominant_scl_t2": "Urban/Bare",
+      "water_both_frac": 0.064,
+      "veg_both_frac": 0.0,
+      "dark_any_frac": 0.0,
+      "auto_category": "candidate_greening_or_reclamation"
+    },
+    {
+      "patch_id": 426,
+      "pixel_count": 578,
+      "area_m2": 57800,
+      "area_ha": 5.78,
+      "bbox_rc": [
+        671,
+        111,
+        733,
+        153
+      ],
+      "centroid_rc": [
+        702.1,
+        138.9
+      ],
+      "lon": 113.85222,
+      "lat": 22.50817,
+      "mean_delta_ndvi": -0.2449,
+      "mean_ndvi_t1": -0.3056,
+      "mean_ndvi_t2": -0.5505,
+      "direction": "decrease",
+      "dominant_scl_t1": "Water",
+      "dominant_scl_t2": "Water",
+      "water_both_frac": 0.991,
+      "veg_both_frac": 0.0,
+      "dark_any_frac": 0.0,
+      "auto_category": "false_water_fluctuation"
+    },
+    {
+      "patch_id": 527,
+      "pixel_count": 564,
+      "area_m2": 56400,
+      "area_ha": 5.64,
+      "bbox_rc": [
+        904,
+        995,
+        957,
+        1035
+      ],
+      "centroid_rc": [
+        933.6,
+        1019.3
+      ],
+      "lon": 113.93727,
+      "lat": 22.48575,
+      "mean_delta_ndvi": -0.4908,
+      "mean_ndvi_t1": 0.6058,
+      "mean_ndvi_t2": 0.1151,
+      "direction": "decrease",
+      "dominant_scl_t1": "Vegetation",
+      "dominant_scl_t2": "Urban/Bare",
+      "water_both_frac": 0.02,
+      "veg_both_frac": 0.007,
+      "dark_any_frac": 0.0,
+      "auto_category": "candidate_veg_loss_or_construction"
+    },
+    {
+      "patch_id": 98,
+      "pixel_count": 550,
+      "area_m2": 55000,
+      "area_ha": 5.5,
+      "bbox_rc": [
+        157,
+        31,
+        199,
+        67
+      ],
+      "centroid_rc": [
+        177.7,
+        46.8
+      ],
+      "lon": 113.84424,
+      "lat": 22.55565,
+      "mean_delta_ndvi": -0.2326,
+      "mean_ndvi_t1": -0.478,
+      "mean_ndvi_t2": -0.7106,
+      "direction": "decrease",
+      "dominant_scl_t1": "Water",
+      "dominant_scl_t2": "Water",
+      "water_both_frac": 1.0,
+      "veg_both_frac": 0.0,
+      "dark_any_frac": 0.0,
+      "auto_category": "false_water_fluctuation"
+    },
+    {
+      "patch_id": 466,
+      "pixel_count": 531,
+      "area_m2": 53100,
+      "area_ha": 5.31,
+      "bbox_rc": [
+        768,
+        352,
+        792,
+        405
+      ],
+      "centroid_rc": [
+        781.3,
+        377.4
+      ],
+      "lon": 113.87523,
+      "lat": 22.50062,
+      "mean_delta_ndvi": -0.3284,
+      "mean_ndvi_t1": 0.5627,
+      "mean_ndvi_t2": 0.2342,
+      "direction": "decrease",
+      "dominant_scl_t1": "Vegetation",
+      "dominant_scl_t2": "Urban/Bare",
+      "water_both_frac": 0.0,
+      "veg_both_frac": 0.0,
+      "dark_any_frac": 0.0,
+      "auto_category": "candidate_veg_loss_or_construction"
+    }
+  ],
+  "diagnostic_cases": [
+    {
+      "case": 1,
+      "label": "FALSE CHANGE (Water Turbidity/Glint)",
+      "patch_id": 148,
+      "pixel_count": 17275,
+      "area_m2": 1727500,
+      "area_ha": 172.75,
+      "bbox_rc": [
+        225,
+        241,
+        588,
+        392
+      ],
+      "centroid_rc": [
+        432.7,
+        306.3
+      ],
+      "lon": 113.86897,
+      "lat": 22.53219,
+      "mean_delta_ndvi": -0.2889,
+      "mean_ndvi_t1": -0.3012,
+      "mean_ndvi_t2": -0.5901,
+      "direction": "decrease",
+      "dominant_scl_t1": "Water",
+      "dominant_scl_t2": "Water",
+      "water_both_frac": 0.992,
+      "veg_both_frac": 0.001,
+      "dark_any_frac": 0.0,
+      "auto_category": "false_water_fluctuation"
+    },
+    {
+      "case": 2,
+      "label": "LAND NDVI DROP #1 (Construction/Clearing)",
+      "patch_id": 161,
+      "pixel_count": 1202,
+      "area_m2": 120200,
+      "area_ha": 12.02,
+      "bbox_rc": [
+        238,
+        315,
+        287,
+        380
+      ],
+      "centroid_rc": [
+        258.9,
+        345.9
+      ],
+      "lon": 113.87315,
+      "lat": 22.5478,
+      "mean_delta_ndvi": -0.579,
+      "mean_ndvi_t1": 0.7296,
+      "mean_ndvi_t2": 0.1506,
+      "direction": "decrease",
+      "dominant_scl_t1": "Vegetation",
+      "dominant_scl_t2": "Urban/Bare",
+      "water_both_frac": 0.0,
+      "veg_both_frac": 0.024,
+      "dark_any_frac": 0.0,
+      "auto_category": "candidate_veg_loss_or_construction"
+    },
+    {
+      "case": 3,
+      "label": "LAND NDVI DROP #2 (Urban/Construction)",
+      "patch_id": 527,
+      "pixel_count": 564,
+      "area_m2": 56400,
+      "area_ha": 5.64,
+      "bbox_rc": [
+        904,
+        995,
+        957,
+        1035
+      ],
+      "centroid_rc": [
+        933.6,
+        1019.3
+      ],
+      "lon": 113.93727,
+      "lat": 22.48575,
+      "mean_delta_ndvi": -0.4908,
+      "mean_ndvi_t1": 0.6058,
+      "mean_ndvi_t2": 0.1151,
+      "direction": "decrease",
+      "dominant_scl_t1": "Vegetation",
+      "dominant_scl_t2": "Urban/Bare",
+      "water_both_frac": 0.02,
+      "veg_both_frac": 0.007,
+      "dark_any_frac": 0.0,
+      "auto_category": "candidate_veg_loss_or_construction"
+    },
+    {
+      "case": 4,
+      "label": "LAND NDVI GAIN #1 (Greening/Park)",
+      "patch_id": 249,
+      "pixel_count": 1158,
+      "area_m2": 115800,
+      "area_ha": 11.58,
+      "bbox_rc": [
+        360,
+        482,
+        431,
+        546
+      ],
+      "centroid_rc": [
+        396.8,
+        507.9
+      ],
+      "lon": 113.88862,
+      "lat": 22.53508,
+      "mean_delta_ndvi": 0.3768,
+      "mean_ndvi_t1": 0.17,
+      "mean_ndvi_t2": 0.5468,
+      "direction": "increase",
+      "dominant_scl_t1": "Urban/Bare",
+      "dominant_scl_t2": "Vegetation",
+      "water_both_frac": 0.067,
+      "veg_both_frac": 0.045,
+      "dark_any_frac": 0.0,
+      "auto_category": "candidate_greening_or_reclamation"
+    },
+    {
+      "case": 5,
+      "label": "LAND NDVI GAIN #2 (Greening/Rehab)",
+      "patch_id": 219,
+      "pixel_count": 494,
+      "area_m2": 49400,
+      "area_ha": 4.94,
+      "bbox_rc": [
+        314,
+        587,
+        359,
+        623
+      ],
+      "centroid_rc": [
+        339.1,
+        608.5
+      ],
+      "lon": 113.8985,
+      "lat": 22.54011,
+      "mean_delta_ndvi": 0.3193,
+      "mean_ndvi_t1": 0.1539,
+      "mean_ndvi_t2": 0.4733,
+      "direction": "increase",
+      "dominant_scl_t1": "Urban/Bare",
+      "dominant_scl_t2": "Urban/Bare",
+      "water_both_frac": 0.0,
+      "veg_both_frac": 0.02,
+      "dark_any_frac": 0.0,
+      "auto_category": "candidate_greening_or_reclamation"
+    },
+    {
+      "case": 6,
+      "label": "SUSPECT SEASONAL VEG / SHADOW",
+      "patch_id": 498,
+      "pixel_count": 78,
+      "area_m2": 7800,
+      "area_ha": 0.78,
+      "bbox_rc": [
+        846,
+        388,
+        855,
+        401
+      ],
+      "centroid_rc": [
+        850.5,
+        395.7
+      ],
+      "lon": 113.87688,
+      "lat": 22.49434,
+      "mean_delta_ndvi": -0.5738,
+      "mean_ndvi_t1": 0.8003,
+      "mean_ndvi_t2": 0.2265,
+      "direction": "decrease",
+      "dominant_scl_t1": "Vegetation",
+      "dominant_scl_t2": "Dark/Shadow",
+      "water_both_frac": 0.0,
+      "veg_both_frac": 0.0,
+      "dark_any_frac": 1.0,
+      "auto_category": "suspect_shadow_or_dark"
+    }
+  ]
+}

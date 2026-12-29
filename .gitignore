@@ -1,0 +1,29 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+
+# Large geospatial data (reproducible via scripts)
+data/raw/
+data/processed/
+*.tif
+*.tiff
+*.jp2
+*.zip
+*.npz
+
+# Keep directory placeholders and lightweight annotations/manifests
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+!data/labels/
+!data/manifests/
+data/labels/crops/
+data/labels/minimap_t2.jpg
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
